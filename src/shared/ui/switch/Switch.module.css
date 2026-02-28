@@ -1,0 +1,41 @@
+.wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.track {
+  width: 46px;
+  height: 26px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.08);
+  position: relative;
+  transition: background 120ms ease, border-color 120ms ease;
+  cursor: pointer;
+}
+
+.thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.90);
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  transition: transform 140ms ease;
+}
+
+.on {
+  background: color-mix(in srgb, var(--accent) 65%, rgba(255,255,255,0.08));
+  border-color: color-mix(in srgb, var(--accent) 55%, rgba(255,255,255,0.10));
+}
+
+.on .thumb {
+  transform: translateX(20px);
+}
+
+.label {
+  font-size: var(--fs-13);
+  color: var(--text-muted);
+}

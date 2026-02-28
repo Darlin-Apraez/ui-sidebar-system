@@ -1,0 +1,56 @@
+.btn {
+  height: var(--control-h);
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  font-size: var(--fs-13);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: transform 120ms ease, background 120ms ease, border-color 120ms ease;
+  user-select: none;
+}
+
+.btn:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.primary {
+  background: color-mix(in srgb, var(--accent) 72%, rgba(255,255,255,0.06));
+  border-color: color-mix(in srgb, var(--accent) 60%, rgba(255,255,255,0.08));
+}
+
+.primary:hover {
+  background: color-mix(in srgb, var(--accent) 80%, rgba(255,255,255,0.06));
+}
+
+.ghost {
+  background: transparent;
+}
+
+.danger {
+  background: color-mix(in srgb, var(--danger) 55%, rgba(255,255,255,0.06));
+  border-color: color-mix(in srgb, var(--danger) 45%, rgba(255,255,255,0.10));
+}
+
+.sm {
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.iconBtn {
+  width: var(--control-h);
+  padding: 0;
+}

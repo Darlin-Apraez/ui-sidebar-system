@@ -1,0 +1,22 @@
+.field { display: grid; gap: 6px; }
+.label { font-size: var(--fs-12); color: var(--text-muted); }
+
+.control {
+  height: var(--control-h);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.06);
+  color: var(--text);
+  padding: 0 12px;
+  outline: none;
+  color-scheme: dark;
+}
+
+.control:focus {
+  border-color: color-mix(in srgb, var(--accent) 60%, rgba(255,255,255,0.10));
+}
+
+.control option {
+  background: #ac93c0;
+  color: rgba(109, 41, 129, 0.92);
+}

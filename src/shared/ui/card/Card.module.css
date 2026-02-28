@@ -1,0 +1,9 @@
+.card {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+}
+
+.padSm { padding: 10px; }
+.padMd { padding: 14px; }
+.padLg { padding: 16px; }

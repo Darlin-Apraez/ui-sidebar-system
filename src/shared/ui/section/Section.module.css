@@ -1,0 +1,22 @@
+.section {
+  display: grid;
+  gap: 10px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.title {
+  font-size: var(--fs-13);
+  font-weight: 650;
+  margin: 0;
+}
+
+.hint {
+  font-size: var(--fs-12);
+  color: var(--text-muted);
+}
